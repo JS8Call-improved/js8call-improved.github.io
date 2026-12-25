@@ -119,7 +119,7 @@ position: relative;
 
                 <br>
                 <br>
-                <div class="banner shadow">Download Links For JS8Call Version 3.0.3</div>
+                <div class="banner shadow">Download Links For JS8Call Version 4.0.1</div>
                 <div class="table-responsive">
                     <table style="margin: 0 auto;font-family: 'Kode Mono', monospace;">
                         <tr style=" font-weight: bold; color: #000000; background-color: #f7fff7; ">
@@ -129,72 +129,79 @@ position: relative;
                         </tr>
                         <tr>
                             <td><a
-                                    href="https://github.com/JS8Call-improved/JS8Call-improved/releases/download/v3.0.3/JS8Call-3.0.3-installer.exe">JS8Call-3.0.3-installer.exe</a>
+                                    href="https://github.com/JS8Call-improved/JS8Call-improved/releases/download/v4.0.1/JS8Call-4.0.1-installer.exe">JS8Call-4.0.1-installer.exe</a>
                             </td>
                             <td>Windows x86_64</td>
-                            <td>July 12,2026</td>
+                            <td>Not Released Yet</td>
                         </tr>
                         <tr>
-                            <td><a
-                                    href="https://github.com/JS8Call-improved/JS8Call-improved/releases/download/v3.0.3/JS8Call_3.0.3.dmg">JS8Call_3.0.3.dmg</a>
+                            <td>
+                                Not available
                             </td>
                             <td>Mac (Apple Silicon)</td>
-                            <td>July 12,2026</td>
+                            <td>See below</td>
                         </tr>
                         <tr>
                             <td><a
-                                    href="https://github.com/JS8Call-improved/JS8Call-improved/releases/download/v3.0.3/JS8Call-v3.0.3-x86_64.AppImage">JS8Call-v3.0.3-x86_64.AppImage</a>
+                                    href="https://github.com/JS8Call-improved/JS8Call-improved/releases/download/v4.0.1/JS8Call-v4.0.1-x86_64.AppImage">JS8Call-v4.0.1-x86_64.AppImage</a>
                             </td>
                             <td>Linux x86_64 (AMD64)</td>
-                            <td>July 12,2026</td>
+                            <td>Not Released Yet</td>
                         </tr>
                         <tr>
                             <td><a
-                                    href="https://github.com/JS8Call-improved/JS8Call-improved/releases/download/v3.0.3/JS8Call-v3.0.3-aarch64.AppImage">JS8Call-v3.0.3-aarch64.AppImage</a>
+                                    href="https://github.com/JS8Call-improved/JS8Call-improved/releases/download/v3.0.3/JS8Call-v3.0.3-aarch64.AppImage">JS8Call-v4.0.1-aarch64.AppImage</a>
                             </td>
                             <td>Linux ARM64</td>
-                            <td>July 12,2026</td>
+                            <td>Not Released Yet</td>
                         </tr>
                     </table>
                 </div>
-                <p></p><br><br><span class="text-alert">Android</span>: Pre-release builds for the Android port can be found here:
-                    <a href="https://github.com/JS8Call-improved/Android-port/releases" target="_blank">
-                        https://github.com/JS8Call-improved/Android-port/releases</a>
-                    <br><br><span class="text-alert">Note</span>: for SHA-256 checksums, licensing information, source code, release
-                    history, and to report issues or contribute to development, please visit the JS8Call repository on
-                    Github: <a
-                        href="https://github.com/JS8Call-improved/JS8Call-improved" target="_blank">https://github.com/JS8Call-improved/JS8Call-improved</a>.
+                <p>
+                    <br><br><span class="text-alert">Note</span>: This is expected to be the final release of the Qt-based JS8Call application. Future
+                    development will focus on independent development of new native JS8 client applications, built on JS8Core. Already implemented on macOS
+                    and iPad, available on the Apple App Store as JS8Call-Mobile (iPad), and JS8 Digital Suite (Mac).
                     <br><br>For previous releases see here: <a
                         href="https://github.com/JS8Call-improved/JS8Call-improved/releases" target="_blank">https://github.com/JS8Call-improved/JS8Call-improved/releases</a>.
-                    <br><br>Latest development builds can be found here: <a
-                        href="https://github.com/JS8Call-improved/JS8Call-improved/releases/tag/a4233d36" target="_blank">
-                        https://github.com/JS8Call-improved/JS8Call-improved/releases/tag/a4233d36</a>.
                 </p>
                 <br>
-
-                <h2>Clarification on the JS8Call Name and Project Organization</h2>
-                <p>We want to clear up some recent confusion regarding the JS8Call name, the JS8Call-Improved
-                    organization, and recent version releases.</p>
-                <p>For many years, the program was released under the name js8call, and development took place under the
-                    js8call organization.</p>
-                <p>With the release of version 2.4.0, two changes occurred at the same time:
-                <ul>
-                    <li>The application name was released as JS8Call-Improved</li>
-                    <li>A new development organization was created called JS8Call-improved</li>
-                </ul>
-                <p>Beginning with version 2.5.0, the application name was restored to JS8Call, which remains the
-                    official name of the software going forward. The development organization, however, continues to
-                    operate under the JS8Call-Improved name.</p>
-                <p>The official website for the JS8Call project is: js8call.com</p>
-
                 <h2>Development Team Update</h2>
                 <p>The development team has continued to grow and now consists of 17 contributors. Jordan Sherer, the
                     original creator of js8call, remains an active member of the development team.</p>
-                <p>We appreciate the community’s patience and continued support as the project evolves. Our goal remains
-                    to maintain clarity, continuity, and transparency while advancing JS8Call’s development.</p>
 
                 <div>
-                    <div>
+                        <h2>What's New in JS8Call 4.0</h2>
+                        <p>Version 4.0.1 is the last hurrah for Qt-based JS8Call. It has a re-designed UI that reduces cpu churn
+                            on lower-end systems, rendering UI components. See the release notes on GitHub for more details.
+                            <br><br> <b>Some information on the Mac release:</b>
+                            
+                            <br> Third-party unsigned builds distributed as "Subspace Edition" have stolen the org.kn4crd.js8call bundle
+                            identifier registered to my (Chris-AC9KH) Apple Developer account. This causes Launch Services and TCC
+                            collisions between signed and unsigned binaries claiming the same identifier while running under the <b>same
+                            binary name</b>. After another user reported compromised settings to Apple, my own signed pre-release bundle was 
+                            rejected during Apple notarization due to reported privilege escalation associated with org.kn4crd.js8call. 
+                            It is not known how many infringing copies of "Subspace Edition" have been distributed. Therefore official Mac 
+                            releases of JS8Call are discontinued due to a malicious actor impersonating a registered developer.
+                            
+                            <br><br>While JS8Call is open source, it is not safe to run software that unscrupulous "developers" with an
+                            AI program have compromised by blatantly stealing a registered developer identity and running the JS8Call process in AI-rebranded 
+                            software. While this situation has always been a very real danger with open-source software, it has been exacerbated by the rise
+                            of malicious actors who use AI programs to easily steal and repackage open-source software and registered developer resources. 
+                            They use GitHub to distribute unsigned binaries with AI-rebranded software running with the JS8Call binary name with a stolen identity 
+                            in attempt to gain access to your JS8Call privacy settings and program configurations.
+                            
+                            <br><br>We encourage users to be vigilant and only download software that is properly signed and notarized from trusted sources. And
+                            be very wary of open-source software that is distributed by third parties that has been modified by AI programs. The open-source
+                            development model used to mean community collaboration and transparency. With the rise of AI it has turned into blatant theft that 
+                            presents a serious security risk to anyone who runs their AI-modified software, and it compromises legitimate copies of the software. 
+                            Unfortunately, this has become quite common in the GitHub ecosystem with people releasing unsigned Mac software with a registered or 
+                            ad-hoc bundle identifier while providing instructions on how to remove the quarantine flag. It is a serious problem that the open-source community 
+                            needs to address. If it continues as it is, Apple will close the loophole and Mac will become like iOS where the only place you can download
+                            signed software is from the App Store. I have chosen to move Mac development to a closed-source model where malicious actors cannot 
+                            steal a registered developer identity and compromise the software.
+                            
+                            <br><br>If you have any questions about this, please contact me directly via the issues page on JS8Call-improved, or our public forum.
+                        </p>
                         <h2>What's New in JS8Call 3.0</h2>
                         <p>Version 3.0.1 is major release that includes several new features and improvements.
                             The UI has been significantly enhanced with a modern look and feel, a new faster JS8 60
@@ -320,7 +327,6 @@ position: relative;
                         <ul>
                             <li>Updated LICENSE and About dialog to include FFmpeg licensing requirements</li>
                         </ul>
-                    </div>
                     <br>
                 </div>
             </div>
